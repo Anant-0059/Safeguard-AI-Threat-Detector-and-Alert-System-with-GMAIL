@@ -1,0 +1,2 @@
+# Safeguard-AI-Threat-Detector-and-Alert-System-with-GMAIL
+🛡️ SafeGuard-AI  SafeGuard-AI is a real-time AI-powered surveillance system that detects potential security threats using computer vision and automatically triggers cloud-based incident reporting.  ## 🚀 Features - Real-time object detection using YOLOv8 - Threat classification (knife, scissors)- AI-generated incident reports using Google Gemini 
