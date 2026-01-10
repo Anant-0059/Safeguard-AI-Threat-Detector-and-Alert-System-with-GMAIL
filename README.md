@@ -1,8 +1,8 @@
-# 🛡️ SafeGuard-AI
+🛡️ SafeGuard-AI
 
 SafeGuard-AI is a real-time AI-powered surveillance system that detects potential security threats using computer vision and automatically triggers cloud-based incident reporting.
 
-## 🚀 Features
+🚀 Features
 - Real-time object detection using YOLOv8
 - Threat classification (knife, scissors, phone, etc.)
 - AI-generated incident reports using Google Gemini
@@ -10,20 +10,20 @@ SafeGuard-AI is a real-time AI-powered surveillance system that detects potentia
 - Automated alerts via AWS SNS (Email)
 - Cooldown-based alert throttling
 
-## 🧠 Architecture
+🧠 Architecture
 Camera → YOLOv8 → Threat Detection  
 → Gemini AI Analysis  
 → S3 Evidence Upload  
 → SNS Email Alert
 
-## 🛠 Tech Stack
+🛠 Tech Stack
 - Python
 - OpenCV
 - YOLOv8
 - AWS (S3, SNS)
 - Google Gemini AI
 
-## ⚙️ Setup
+⚙️ Setup
 
 ```bash
 git clone https://github.com/yourusername/SafeGuard-AI.git
